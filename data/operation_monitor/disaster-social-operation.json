@@ -38,7 +38,7 @@
     ],
     "since_date": "2026-07-28"
   },
-  "generated_at": "2026-11-30T12:19:25.163Z",
+  "generated_at": "2026-12-01T03:06:17.509Z",
   "AUTO_PUBLISH": false,
   "AUTO_APPLY": false,
   "STOP_AT": "REVIEW_QUEUE",
@@ -106,9 +106,9 @@
   },
   "last_updated": {
     "inbox": null,
-    "review_queue": "2026-11-30T12:19:22.205Z",
-    "apply_queue": "2026-11-30T12:19:22.246Z",
-    "index": "2026-11-30T12:19:22.315Z"
+    "review_queue": "2026-12-01T03:06:15.070Z",
+    "apply_queue": "2026-12-01T03:06:15.102Z",
+    "index": "2026-12-01T03:06:15.161Z"
   },
   "incomplete_items": [
     {
